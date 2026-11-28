@@ -1,0 +1,273 @@
+// 1
+var name = window.prompt("enter your name");
+var age = window.prompt("enter your age");
+var birthyear = 2026 - age;
+
+console.log("Hello " + name + "! You are " + age + " years old and you were born around " + birthyear);
+// 2
+var EGP=window.prompt("enter your EGP")
+var USD=EGP/47.22
+var EUR=EGP/54.35
+var GBP=EGP/61.95
+console.log(EGP + " EGP = $" + USD.toFixed(2) + " USD, " + "€" + EUR.toFixed(2) + " EUR, " + "£" + GBP.toFixed(2) + " GBP");
+
+// 3
+var x=window.prompt("enter number")
+if(x%2==0)
+    {
+    console.log(x +" is an even number")
+}
+else{
+    console.log(x +" is an odd number")
+}
+// 4
+var hour=window.prompt("enter hour")
+if(hour>=0 &&hour<=11){
+    console.log("Good morning!");
+    
+}
+else if(hour>=11 && hour<=17){
+    console.log("Good afternoon!");
+    
+}
+else{
+     console.log("Good evening!");
+}
+// 5
+var score1= window.prompt("enter first score")
+var score2=window.prompt("enter scond score")
+var score3=window.prompt("enter third score")
+var average=( +score1+ +score2+ +score3)/3
+if(average>=50){
+    console.log("Average: " + average.toFixed(2) + ", Status: Pass");
+    
+}
+else{
+ console.log("Average: " + average.toFixed(2) + ", Status: Fail");
+}
+// 6
+var num1= +window.prompt("enter first number")
+var num2=+window.prompt("enter scond number")
+
+var operator=window.prompt("enter your operator")
+if(operator=="+"){
+    console.log(num1 + " + " + num2 +" = " +(num1+num2));
+    
+}
+else if(operator=="-")
+{
+    console.log(num1 + " - " + num2+ " = " +(num1-num2))
+}
+else if(operator=="/"){
+    console.log(num1 + " / " + num2 +" = " +(num1/num2));
+}
+   
+else{
+     console.log(num1 + " * " + num2 +" = " +(num1*num2));
+}
+
+// 7
+var num= +window.prompt("enter number")
+for(i=1 ;i<=10;i++){
+console.log(num + " x " +i+" = " +(num*i)+"\n")
+}
+// 8
+for(i=2;i<=10;i+=2){
+    console.log(i)
+}
+// 9
+var resulte=1
+for(var i=5;i>=1;i--){
+    resulte=resulte*i
+
+}
+console.log(resulte)
+// 10
+var n = 1;
+
+while (n * n <= 50) {
+    n++;
+}
+
+console.log(n);
+// 11
+var x=+window.prompt("enter  first number")
+var y=+window.prompt("enter  second number")
+
+
+x=x+y
+y=x-y
+x=x-y
+console.log("After Swapping: " + "num1=" + x +", "+ "num2=" + y)
+// 12
+var age=+window.prompt("enter your age")
+var hasTicket=window.prompt("enter your ticket status")
+if(age>=18 || hasTicket=="yes"){
+    console.log("Access granted: true")
+}
+else{
+    console.log("Access granted: false")
+}
+// 13
+var a=+window.prompt("enter your num1")
+var b=+window.prompt("enter your num2")
+var c=+window.prompt("enter your num3")
+if(a>b){
+    if(a>c){
+        console.log( "Largest number is: "+ a)
+    }
+    else{
+        console.log( "Largest number is: "+ c)
+    }
+
+
+}
+else{
+    if(b>c){
+console.log( "Largest number is: "+ b)
+    }
+    else{
+        console.log( "Largest number is: "+ c)
+    }
+}
+// 14
+var hours=+window.prompt("enter your hours")
+var rate=+window.prompt("enter your rate")
+var regular;
+var overTime;
+var total;
+if(hours>40){
+    regular=40*rate
+    overTime=(hours-40)*rate*1.5
+
+}
+else{
+     regular=hours*rate
+     overTime=0
+
+}
+total=regular + overTime
+
+
+console.log("Regular: $" +regular+", "+"Overtime: $"+ overTime+", " +"Total: $"+ total);
+
+"Regular: $1000, Overtime: $375, Total: $1375"
+
+
+// 15
+var wight=+window.prompt("enter your wight") 
+var hight=+window.prompt("enter your hight") 
+var bmi=wight/(hight*hight)
+
+if(bmi<18.5){
+    console.log("BMI: "+bmi.toFixed(2) +" - "+"Underweight")
+}
+else if(bmi>=18.5 && bmi<=24.9)
+{
+     console.log("BMI: "+bmi.toFixed(2) +" - "+"Normal weight")
+}
+else if(bmi>=25 && bmi<=29.9)
+{
+     console.log("BMI: " +bmi.toFixed(2)  +" - "+"Overweight")
+}
+else{
+    console.log("BMI: "+bmi.toFixed(2) +" - "+"Obese")
+}
+// 16
+
+var amount = +window.prompt("Enter your amount");
+
+var tax = amount * 0.10;
+var discount = 0;
+
+if (amount > 100) {
+    discount = amount * 0.05;
+}
+
+var finalPrice = amount + tax - discount;
+
+console.log("Subtotal: $" + amount +
+    ", Tax: $" + tax +
+    ", Discount: $" + discount +
+    ", Final: $" + finalPrice);
+// 17
+
+var operation = window.prompt("Enter an operator: 1 Balance, 2 Withdraw, 3 Deposit");
+
+if (operation === "1") {
+    var currentBalance = +window.prompt("Enter a balance");
+
+    console.log(`Your balance is: $${currentBalance}`);
+}
+else if (operation === "2") {
+    var amount = +window.prompt("Enter an amount");
+    var currentBalance = +window.prompt("Enter a balance");
+
+    console.log(`Withdrew $${amount}. New balance: $${currentBalance - amount}`);
+}
+else if (operation === "3") {
+    var amount = +window.prompt("Enter an amount");
+    var currentBalance = +window.prompt("Enter a balance");
+
+    console.log(`Deposited $${amount}. New balance: $${currentBalance + amount}`);
+}
+else {
+    console.log("Invalid operation");
+}
+
+
+ //    18
+for(var i=1 ; i<= 100 ; i++)
+{
+    if(i%3==0 && i%5==0)
+    {
+        console.log('FizzBuzz'+" ");
+        
+    }
+    else if (i%3==0)
+    {
+        console.log('Fizz'+" ");
+    }
+    else if (i%5==0)
+    {
+        console.log('Buzz'+" ");
+    }
+    else
+    {
+        console.log(i +" " );
+        
+    }
+}
+        //   19
+
+var rows = +window.prompt("Enter the number of rows")
+
+for(var i=1 ; i<=rows ;i++)
+{
+    for(var j=1 ; j<=i ; j++)
+    {
+        console.log("*");
+        
+        
+    }
+    console.log("\n");
+}
+
+//        20
+var rows = +window.prompt("Enter the number of rows")
+for(var i=1 ; i<=rows ;i++)
+{
+    var space=""
+    for(var j=1 ; j<=rows-i ; j++)
+    {
+        space+=" "
+    }
+    for(var m=1 ; m<=i ; m++)
+    {
+        space+="*"
+    }
+       console.log(space);
+        
+    console.log("\n");
+    
+}
